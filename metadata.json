@@ -1,0 +1,6 @@
+{
+  "name": "Chop Shop Sushi",
+  "description": "Audio sample cutter, 9-pad drum machine, speed & pitch FX processor, step sequencer, and high-quality audio exporter supporting MP3, MP4, WAV, and FLAC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
